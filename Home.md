@@ -6,3 +6,4 @@
 使い道は...
 英語キーボードのPCから、日本語キーボード配列の設定のままになっているリモートデスクトップセッションで普通にキータイプできるようにすることです。
 
+[AppKeyChanger.zip](https://github.com/shii4c/AppKeyChanger/files/1612357/AppKeyChanger.zip)
